@@ -59,6 +59,7 @@ class AuthService_2904 {
                     }
                 }, 500);
             });
+            
 
         } catch (error) {
             if (error instanceof ValidationError_2904 || error instanceof AuthError_2904) {
@@ -67,7 +68,6 @@ class AuthService_2904 {
                 throw new SystemError_2904(error.message);
             }
         } finally {
-            
             console.log("[System] Proses login selesai (finally block executed)");
         }
     }
